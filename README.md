@@ -4,7 +4,7 @@
 
 **backlogsync keeps `BACKLOG.md` the single source of truth for planned work**: it checks the file, generates `ROADMAP.md` from it, and syncs GitHub issues and milestones one way — from the file to GitHub, never back. A Node CLI with zero runtime dependencies, and a composite GitHub Action that runs the same code.
 
-**Status:** 0.1.0, the first version on npm. It replaces the `scripts/backlog.mjs` that seven repositories each carried, and on 2026-10-01 it reproduced every one of their committed roadmaps byte for byte and planned the same sync, decision for decision, on their real issues (see [Compatibility](#compatibility)). The gate on 0.1.0 — one of those repositories migrated and its sync observed on GitHub — was met the same day by skilltrigger.
+**Status:** 0.2.0, on npm; [CHANGELOG.md](CHANGELOG.md) has what each version changed. It replaces the `scripts/backlog.mjs` that seven repositories each carried, and on 2026-10-01, at 0.1.0, it reproduced every one of their committed roadmaps byte for byte and planned the same sync, decision for decision, on their real issues (see [Compatibility](#compatibility)). The gate on 0.1.0 — one of those repositories migrated and its sync observed on GitHub — was met the same day by skilltrigger.
 
 ## What it does
 
