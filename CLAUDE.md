@@ -99,7 +99,7 @@ npm run build:site && open site/dist/index.html # when the README changed
 
 ## Releasing
 
-The runbook lives in [CONTRIBUTING.md](CONTRIBUTING.md#releasing). The first version on
-npm, 0.1.0, is published by hand (BS-9): npm cannot configure a trusted publisher for a
-package that does not exist. Never run `npm publish` or `npm login` on the maintainer's
+The runbook lives in [CONTRIBUTING.md](CONTRIBUTING.md#releasing). In short: bump the version
+and the changelog in a pull request, merge, tag the merge commit `backlogsync--vX.Y.Z`, and
+`release.yml` publishes to npm over OIDC. Only 0.1.0 was published by hand (BS-9). Never run `npm publish` or `npm login` on the maintainer's
 behalf.
